@@ -1,0 +1,12 @@
+{
+  "name": "audio-cloudinary-uploader",
+  "version": "1.0.0",
+  "description": "Upload suhani_mp3 folder to Cloudinary",
+  "main": "upload_to_cloudinary.js",
+  "scripts": {
+    "upload": "node upload_to_cloudinary.js"
+  },
+  "dependencies": {
+    "cloudinary": "^2.5.1"
+  }
+}
